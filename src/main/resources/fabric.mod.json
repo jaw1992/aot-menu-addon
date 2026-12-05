@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "aotmenu",
+  "version": "${version}",
+  "name": "AoT Menu (аддон для Danny's AoT)",
+  "description": "Меню со статами, скинами (кейсы за убийства титанов), миссиями и сюжетом.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.aotmenu.AotMenu"],
+    "client": ["dev.aotmenu.client.AotMenuClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "dannys-aot": "*"
+  }
+}
